@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-014711-6971-SchurChannelDiamondLowerBoundStrictness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does\n$$\n\\frac{1}{2}D(\\Phi,\\Lambda_d)<D\\bigl(\\Phi,\\operatorname{Conv}(\\mathcal U_d)\\bigr)\n$$\nhold for every positive integer $d$ and every Schur channel $\\Phi\\in\\mathcal S_d$? This is the first inequality in the two-sided bound of Theorem Three, with strictness as conjectured by the authors.",
+          "title": "Strictness of the diamond-distance lower bound for Schur channels",
+          "value": "The question tests where the diamond-distance lower bound for Schur channels can be attained."
+        },
+        "zh": {
+          "statement": "下列严格不等式是否对每个正整数 $d$ 和每个 Schur 信道 $\\Phi\\in\\mathcal S_d$ 都成立？\n$$\n\\frac{1}{2}D(\\Phi,\\Lambda_d)<D\\bigl(\\Phi,\\operatorname{Conv}(\\mathcal U_d)\\bigr)\n$$\n这是作者对定理三双边界中第一个不等式提出的严格性猜想。",
+          "title": "Schur 信道钻石距离下界的严格性",
+          "value": "这个问题检验 Schur 信道钻石距离的下界在哪些情形能够取等。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nengkun Yu",
+          "Runyao Duan",
+          "Quanhua Xu"
+        ],
+        "locator": "Section Five, page nine, the paragraph immediately after the proof of Theorem Three, referring to the first inequality of Equation Eight on page eight.",
+        "path": "README.md",
+        "prior_credit": "Nengkun Yu, Runyao Duan and Quanhua Xu proved the two-sided estimate and proposed strictness for its lower bound. The fixed Trureturing dossier records that the identity channel lies in both competitor classes and that zero common distance gives equality in the lower bound.",
+        "revision": "cb66bad059a918ee7fc13b92e0d03cd81403f52a",
+        "sha256": "2598f1a3141ace77c2c499a6be71a70285b663e2e406ff776c30e53258b43686"
+      },
+      "state": "preparing",
+      "target_digest": "a046ab9c5a280863086364fe5824db11a1d50eb50375838d1df21b3a94394264"
+    }
+  }
 }
