@@ -24,6 +24,30 @@
           "value": "这个问题检验 Schur 信道钻石距离的下界在哪些情形能够取等。"
         }
       },
+      "review": {
+        "boundary_cases": "The hypothesis allows dimension one and allows targets already in the convex hull. At the identity channel, both distances are zero. The target uses the strict order in keeping with the conjecture.",
+        "correspondence": {
+          "conclusion": "The conjecture asserts that one half of the distance to the intersection is strictly smaller than the distance to the full convex hull of unitary channels.",
+          "correspondence": "The positive dimension, local Schur and mixture predicates, block amplification, supremum and infimum encode the statement and definitions read from the source.",
+          "definitions": "The manuscript uses finite complex matrix algebras, Schur symbols with unit diagonal, finite unitary mixtures, the Schur intersection of that convex hull, and the unhalved diamond distance.",
+          "hypotheses": "The scope is every positive finite dimension and every Schur channel in the chosen orthonormal basis.",
+          "reviewer": "site-review-n-nXjsi2DSojPpwQlBNOyBOqtAxLyoMyDEuagq_zZD4",
+          "scope": "The first comparison of Equation Eight is the clause under review. The same original remark poses the upper comparison as an independent equality.",
+          "source_statement": "The first preprint of Yu, Duan and Xu asks in the paragraph after the proof of Theorem Three whether the first inequality in Equation Eight should be strict."
+        },
+        "dependencies": "The comparison uses the paper’s characterization of Schur channels, its trace and diamond norm conventions, and its definition of the two competitor sets. The frozen statement uses Mathlib and local definitions.",
+        "domains": "The system and reference have positive finite dimensions. Matrices are complex and square, and the weights and the norm and distance values are real.",
+        "evidence": {
+          "audit_sha256": "d9944022758649536d9df7cb3a45a6b74103c1a339e1e1dcd193885e37b8c88b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "28d5a10ab352cca48918f60c6c5038b56503ae780ce02df154f558855c5ec4a9"
+        },
+        "nonvacuity": "The identity action has an all-ones Schur symbol and is a one-term unitary mixture. It witnesses the nonemptiness of the competitor classes and of the class of admissible targets.",
+        "preparer": "site-publication-cb66bad059a918ee7fc13b92e0d03cd81403f52a",
+        "reviewer": "site-review-n-nXjsi2DSojPpwQlBNOyBOqtAxLyoMyDEuagq_zZD4",
+        "source_sha256": "2598f1a3141ace77c2c499a6be71a70285b663e2e406ff776c30e53258b43686",
+        "target_digest": "a046ab9c5a280863086364fe5824db11a1d50eb50375838d1df21b3a94394264"
+      },
       "source": {
         "authors": [
           "Nengkun Yu",
@@ -36,7 +60,7 @@
         "revision": "cb66bad059a918ee7fc13b92e0d03cd81403f52a",
         "sha256": "2598f1a3141ace77c2c499a6be71a70285b663e2e406ff776c30e53258b43686"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a046ab9c5a280863086364fe5824db11a1d50eb50375838d1df21b3a94394264"
     }
   }

@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is included and realizes a zero-distance case. Dimension zero lies outside the source domain.",
+      "clause": "quantified-domain",
+      "conclusion": "The final comparison applies to every action that satisfies the Schur predicate in the chosen dimension.",
+      "definitions": "Fin d indexes rows and columns in the fixed orthonormal basis of a complex space of dimension d.",
+      "dependencies": "The paper uses a fixed orthonormal basis in Section Two, page four. The matrix space uses the corresponding finite indices.",
+      "hypotheses": "The dimension must be positive. The local predicate on channel actions supplies the Schur hypothesis.",
+      "nonvacuity": "Every positive dimension admits the identity action, which is Schur in the given basis.",
+      "quantifiers": "The manuscript asks about every positive integer dimension and every Schur channel in that dimension.",
+      "scope_and_credit": "The domain follows Theorem Three and the first conjectured comparison immediately after its proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The symbol may be singular. The all-ones matrix is allowed and gives the identity in every positive dimension.",
+      "clause": "schur-channel",
+      "conclusion": "The Schur predicate restricts the target action and also tests membership in the smaller competitor class.",
+      "definitions": "The local predicate uses the Hadamard product, with positive semidefinite symbol and all diagonal entries equal to one.",
+      "dependencies": "Proposition Two and the definition following Proposition Three identify the symbol conditions and channel property.",
+      "hypotheses": "These symbol conditions characterize the completely positive, trace-preserving Schur multipliers in the fixed basis.",
+      "nonvacuity": "The positive semidefinite outer product of the all-ones vector with its adjoint has unit diagonal and witnesses the identity action.",
+      "quantifiers": "For each candidate action a single complex matrix must give its value on every input matrix.",
+      "scope_and_credit": "The definition is Yu, Duan and Xu’s definition of Schur channels on page four of the first preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The weight sum excludes an empty family, permits zero weights and includes singleton mixtures.",
+      "clause": "mixed-unitary",
+      "conclusion": "The predicate describes the full convex hull of unitary channels used as the larger competitor class.",
+      "definitions": "The action is the weighted sum of conjugations by the chosen unitary matrices, using their conjugate transposes.",
+      "dependencies": "Section One allows finite convex mixtures. Section Two defines unitary channels by conjugation.",
+      "hypotheses": "Weights are nonnegative and sum to one. Each matrix in the family is unitary in the same dimension as the channel.",
+      "nonvacuity": "Taking the identity matrix as the sole unitary and using weight one gives the identity channel.",
+      "quantifiers": "Membership is witnessed by a finite family of unitary matrices and real weights acting jointly on every input.",
+      "scope_and_credit": "This is the convex hull on the right of the first comparison in Equation Eight, with all unitary channels admitted.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The classes can overlap at the target itself. For a Schur channel in the convex hull, both distances vanish.",
+      "clause": "competitor-intersection",
+      "conclusion": "The left side uses distance to the intersection. The right side uses distance to the full convex hull.",
+      "definitions": "The set tested by both predicates is the intersection of the Schur class with the full convex hull of unitary channels.",
+      "dependencies": "Section Five defines the intersection just before Theorem Three. Its characterization by diagonal mixtures is compatible with this set.",
+      "hypotheses": "A member of the smaller class must simultaneously admit a Schur symbol and a finite unitary mixture.",
+      "nonvacuity": "The identity satisfies both tests, so the smaller class and the full convex hull are nonempty.",
+      "quantifiers": "Both sets range over actions on the same complex matrix space as the target Schur channel.",
+      "scope_and_credit": "The competitor classes follow Yu, Duan and Xu. The formal target concerns the lower-bound comparison between their distances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The construction admits singular matrices, including the zero matrix with square root and trace both zero.",
+      "clause": "trace-norm",
+      "conclusion": "The trace of the positive square root is real and nonnegative. The real infimum of the singleton of its possible values gives the trace norm.",
+      "definitions": "A positive semidefinite matrix whose square is the adjoint times the input is the positive square root.",
+      "dependencies": "Section Two, page three defines the trace norm as the trace of the positive square root of the adjoint product.",
+      "hypotheses": "The square root is taken of the positive semidefinite product of the adjoint and the matrix itself.",
+      "nonvacuity": "Every complex square matrix has a positive semidefinite adjoint product with a unique positive semidefinite square root.",
+      "quantifiers": "The local norm is defined for matrices over any finite index type used by the matrix and amplified matrix spaces.",
+      "scope_and_credit": "The norm implements the paper’s unscaled trace-norm convention on both the amplified input and the output.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The reference dimension can be one, and the supremum also admits arbitrary larger finite reference systems.",
+      "clause": "diamond-norm",
+      "conclusion": "Subtracting the amplified outputs gives the amplified difference, and its trace norm is taken without a factor of one half.",
+      "definitions": "For each pair of reference indices the amplification applies the action to the corresponding system block, leaving the reference factor fixed.",
+      "dependencies": "The induced trace norm and its amplification are defined on page three, and page four identifies the distance of two channels with the diamond norm of their difference.",
+      "hypotheses": "The distance compares two admissible linear actions on the same system. The trace-norm cap applies to the joint input.",
+      "nonvacuity": "Reference dimension one and the zero matrix give an admissible test. Proposition One gives finite stabilization for the bounded supremum.",
+      "quantifiers": "The supremum ranges over every positive reference dimension and every complex joint input in the trace-norm unit ball.",
+      "scope_and_credit": "The frozen definition uses the general diamond norm because the larger competitor class includes arbitrary unitary mixtures.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the target belongs to the class, its distance from itself supplies zero and nonnegativity makes the infimum zero.",
+      "clause": "distance-to-set",
+      "conclusion": "The resulting distances agree with the paper’s class distances and use its diamond norm without rescaling.",
+      "definitions": "The real infimum is taken over the image of the competitor set under the map sending a competitor to its diamond distance from the target.",
+      "dependencies": "The paper defines class distance by an infimum on page one and the pairwise diamond distance on page four.",
+      "hypotheses": "The two competitor sets contain the identity, and the diamond distances are nonnegative, as required for the real infima here.",
+      "nonvacuity": "The identity gives a member of each competitor set for every admissible dimension and yields a finite distance candidate.",
+      "quantifiers": "For each target and each displayed competitor class, the infimum ranges over the distances to every member of that class.",
+      "scope_and_credit": "The formal target keeps the distance definition by infimum. The conjecture does not require a construction of a minimizing channel.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity is in both classes and gives zero for each distance, so it refutes the universal strict comparison.",
+      "clause": "strict-lower-bound",
+      "conclusion": "The proposed relation is strict less-than in the first position of Equation Eight. The frozen proposition asserts the conjecture in the affirmative direction.",
+      "definitions": "The left operand is one half of the unhalved distance to the intersection. The right operand is the unhalved distance to the unitary-channel convex hull.",
+      "dependencies": "Theorem Three gives the non-strict inequalities on page eight. The following page supplies the strictness conjecture and the dossier records the zero-distance case.",
+      "hypotheses": "The theorem and the subsequent remark quantify Schur channels on a fixed matrix space without an explicit exclusion of mixed-unitary targets.",
+      "nonvacuity": "Already in dimension one the identity meets all hypotheses, yielding an actual instance of the universal conjecture.",
+      "quantifiers": "The conjectured comparison is universal in positive dimension and in the Schur channel, with the indicated competitor sets fixed by dimension.",
+      "scope_and_credit": "The original conjecture belongs to Yu, Duan and Xu. The adjacent upper-bound equality has its own topic, and the Trureturing dossier records the written refutation of universal strictness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "28d5a10ab352cca48918f60c6c5038b56503ae780ce02df154f558855c5ec4a9",
+  "repository": "lean4human/L4H-20261212-014711-6971-SchurChannelDiamondLowerBoundStrictness",
+  "reviewer_operation": "site-review-n-nXjsi2DSojPpwQlBNOyBOqtAxLyoMyDEuagq_zZD4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first arXiv version of Yu, Duan and Xu defines the class distance on page one, the channel and norm conventions on pages three and four, and the competitor intersection and non-strict bounds on page eight. The paragraph after the proof on page nine explicitly proposes strictness of the first inequality and equality in the second. The frozen target covers the first proposal with the original factor, direction and Schur scope. Section Five motivates the distance by channels outside the convex hull, while the theorem and the conjecture give no such additional hypothesis. Both competitor sets contain the identity. The dossier’s written zero-distance case therefore refutes the universal comparison represented here.",
+  "source_digest": "2598f1a3141ace77c2c499a6be71a70285b663e2e406ff776c30e53258b43686",
+  "target_id": "proposition"
+}
